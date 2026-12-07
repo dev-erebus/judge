@@ -1,8 +1,8 @@
 # Ayushmann Dubey — Technical Judge & Repo Auditor
 
 [![Tests](https://github.com/dev-erebus/judge/actions/workflows/ci.yml/badge.svg)](https://github.com/dev-erebus/judge/actions/workflows/ci.yml)
-![Python 3.10+ Stdlib Only](https://img.shields.io/badge/python-3.10%2B%20stdlib%20only-blue)
-![Scoring](https://img.shields.io/badge/scoring-100%25%20human--judged-brightgreen)
+[![Python 3.10+ Stdlib Only](https://img.shields.io/badge/python-3.10%2B%20stdlib%20only-blue)](./scripts)
+[![Scoring](https://img.shields.io/badge/scoring-100%25%20human--judged-brightgreen)](./RUBRIC.md)
 
 **C/C++ Runtimes · AI/LLM Systems · Agentic Tooling & AI Security**  
 Kanpur, India · [GitHub](https://github.com/dev-erebus) · [LinkedIn](https://www.linkedin.com/in/ayushmanndubey) · [Hugging Face](https://huggingface.co/Erebus007) · `ayushmanndubey@proton.me`
