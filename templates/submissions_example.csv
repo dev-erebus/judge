@@ -1,0 +1,4 @@
+team_name,track,submission_url,repo_url,repo_path
+Team Aegis,AI Security,https://devfolio.co/projects/aegis,https://github.com/example/aegis-guard,./clones/aegis-guard
+Team EdgeQuant,Edge AI / Systems,https://devfolio.co/projects/edgequant,https://github.com/example/edge-quant,./clones/edge-quant
+Team FlashDump,Generative AI,https://devfolio.co/projects/flashdump,https://github.com/example/flashdump,./clones/flashdump
