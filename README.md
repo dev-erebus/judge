@@ -98,7 +98,7 @@ python scripts/route_survivors.py \
 
 ## Engineering Background (What I Actually Ship)
 
-I judge **AI/ML & LLM Systems**, **C/C++ & Low-Level Systems**, and **AI Security / Developer Tooling**. Rather than listing buzzwords, here is verifiable code you can click directly:
+I judge **AI/ML & LLM Systems**, **C/C++ & Low-Level Systems**, and **AI Security / Developer Tooling**. I would appreciate a quick glimpse of my engineering to anyone visiting this repo, for better understanding of my expertise. Here are few clickable links to a few of my published artifacts:
 
 ### Upstream Runtime Contributions
 
